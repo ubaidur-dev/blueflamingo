@@ -39,12 +39,12 @@ php artisan serve
 
 ## Project structure
 
-- `app/Http/Controllers/Front/` — public-facing marketing site, checkout and orders
-- `app/Http/Controllers/Admin/` — admin panel: CMS, services, blog, users, roles, data management
-- `resources/views/front/` — marketing site templates
-- `resources/views/admin/` — admin panel templates
-- `resources/views/ecommerce/` — checkout and subscription package views
-- `database/migrations/`, `database/seeders/` — schema and seed data, including the CMS page sections and legal pages
+- `app/Http/Controllers/Front/`: Public-facing marketing site, checkout and orders
+- `app/Http/Controllers/Admin/`: Admin panel: CMS, services, blog, users, roles, data management
+- `resources/views/front/`: Marketing site templates
+- `resources/views/admin/`: Admin panel templates
+- `resources/views/ecommerce/`: Checkout and subscription package views
+- `database/migrations/`, `database/seeders/`: Schema and seed data, including the CMS page sections and legal pages
 
 ## Status
 
